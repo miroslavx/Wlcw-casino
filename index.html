@@ -1,0 +1,70 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>WE LOVE COLD WAR CASINO (PROTOTIP)</title>
+  <link rel="stylesheet" href="css/game.css">
+</head>
+<body>
+  <div class="noise" aria-hidden="true"></div>
+
+  <main class="shell">
+    <header class="top">
+      <img src="assets/images/Kgb.png" alt="KGB">
+      <div>
+        <div class="kicker">WE LOVE COLD WAR CASINO (PROTOTIP)</div>
+        <div class="subtitle">TOP SECRET 198X</div>
+      </div>
+      <img src="assets/images/Cia.png" alt="CIA">
+    </header>
+
+    <div class="layout">
+      <section class="machine" aria-label="Slot machine">
+        <div class="ticker" aria-label="Intercepted transmission">
+          <span id="tickerText"></span>
+        </div>
+
+        <div class="reels" id="reels"></div>
+
+        <div class="stats">
+          <div class="stat"><small>CREDITS</small><b id="credits">100</b></div>
+          <div class="stat"><small>BET</small><b id="bet">5</b></div>
+          <div class="stat"><small>WIN</small><b id="lastwin">0</b></div>
+        </div>
+
+        <div class="controls">
+          <button id="betBtn">BET +</button>
+          <button class="spin" id="spinBtn">SPIN</button>
+          <button id="soundBtn">SOUND: ON</button>
+        </div>
+
+        <div class="message" id="message">INSERT DOSSIER. PRESS SPIN OR SPACE.</div>
+      </section>
+
+      <aside class="panel">
+        <h2>PAY TABLE</h2>
+        <div id="paytable"></div>
+
+        <div class="fun">
+          <button id="dossierBtn">▣ DOSSIER</button>
+          <button class="red" id="redBtn">НЕ НАЖИМАТЬ</button>
+        </div>
+
+        <div class="brief" id="brief">
+          <span class="stamp">РАССЕКРЕЧЕНО</span>
+          <p>THREE IDENTICAL SYMBOLS PAY THE JACKPOT. THREE SYMBOLS FROM ONE BLOC FORM A SECRET NETWORK.</p>
+        </div>
+      </aside>
+    </div>
+
+    <footer class="footer">
+      <span>C-64 TERMINAL // CHANNEL 8</span>
+      <span id="clock">00:00:00</span>
+      <span>НЕ ДЛЯ ПЕЧАТИ</span>
+    </footer>
+  </main>
+
+  <script src="js/game.js"></script>
+</body>
+</html>
